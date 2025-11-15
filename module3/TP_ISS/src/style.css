@@ -1,0 +1,22 @@
+html, body {
+    margin: 0;
+    font-family: 'Source Code Pro', monospace;
+}
+
+body {
+    background-color: bisque;
+    text-align: center;
+    background-image: url('../public/iss_back.jpg');
+    background-size: cover;
+}
+
+#map {
+    margin: 0 auto;
+    height: 450px;
+    width: 700px;
+}
+
+#issPosition {
+    color: white;
+    margin-bottom: 1.5rem;
+}
